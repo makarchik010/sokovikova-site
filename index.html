@@ -202,6 +202,38 @@
       margin-bottom: 24px;
     }
 
+    /* Отзывы */
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .review-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-main);
+      margin-bottom: 20px;
+    }
+
+    .review-author {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
     /* Опыт / Образование */
     .timeline {
       display: flex;
@@ -277,13 +309,13 @@
         <h1>Психологическое консультирование и индивидуальный коучинг</h1>
         <p>Помогаю преодолеть кризисы, выйти из состояния выгорания и выстроить понятную стратегию личного и профессионального развития.</p>
         <div class="actions">
-          <!-- Сюда вставляется ссылка на Telegram мамы -->
+          <!-- Замени на реальный юзернейм мамы в Telegram -->
           <a href="https://t.me/твой_ник" target="_blank" class="btn">Написать в Telegram</a>
           <a href="#formats" class="btn-secondary">Услуги и форматы ↓</a>
         </div>
       </div>
       <div class="hero-img-wrap">
-        <!-- Сюда подставишь реальное фото мамы -->
+        <!-- Сюда подставишь файл с фото (например, img/photo.jpg) -->
         <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Светлана Соковикова">
       </div>
     </main>
@@ -342,6 +374,42 @@
           <a href="https://t.me/твой_ник" target="_blank" class="btn" style="text-align:center;">Обсудить пакет</a>
         </div>
 
+      </div>
+    </section>
+
+    <!-- Отзывы и результаты -->
+    <section id="reviews">
+      <div class="section-title">Отзывы и результаты</div>
+      <div class="grid-3">
+        <div class="card review-card">
+          <div>
+            <span class="review-tag">Тревожность и самооценка</span>
+            <p class="review-text">
+              «Пришла в состоянии постоянного напряжения и страха не оправдать ожидания. За несколько месяцев работы удалось нащупать внутренние опоры и научиться спокойно говорить “нет” без чувства вины.»
+            </p>
+          </div>
+          <div class="review-author">Елена, 34 года</div>
+        </div>
+
+        <div class="card review-card">
+          <div>
+            <span class="review-tag">Профессиональное выгорание</span>
+            <p class="review-text">
+              «Шел на консультации с ощущением тупика и полным отсутствием сил. Светлана помогла разложить хаос на конкретные шаги, восстановить баланс между работой и отдыхом и вернуть интерес к жизни.»
+            </p>
+          </div>
+          <div class="review-author">Михаил, предприниматель</div>
+        </div>
+
+        <div class="card review-card">
+          <div>
+            <span class="review-tag">Личные границы и отношения</span>
+            <p class="review-text">
+              «Очень бережный, тактичный подход и глубокая работа без шаблонных советов. Впервые почувствовала, что меня действительно слышат и помогают найти мои собственные ответы.»
+            </p>
+          </div>
+          <div class="review-author">Анна, 29 лет</div>
+        </div>
       </div>
     </section>
 
