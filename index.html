@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Светлана Соковикова — Психолог и коуч</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FBFBFA;
+      --card-bg: #FFFFFF;
+      --text-main: #191919;
+      --text-muted: #6B6B6B;
+      --border: #E8E8E6;
+      --accent: #2A2A2A;
+      --accent-hover: #000000;
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 20px;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    /* Навигация */
+    header {
+      padding: 32px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background-color: #27C93F;
+      border-radius: 50%;
+    }
+
+    /* Первый экран */
+    .hero {
+      padding: 80px 0 60px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(32px, 4.5vw, 44px);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .hero-text p {
+      font-size: 17px;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      font-weight: 300;
+      max-width: 480px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 12px 16px;
+    }
+
+    .hero-img-wrap {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background-color: var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Блоки */
+    section {
+      padding: 64px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+
+    /* Сетка тем / запросов */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Форматы и цены */
+    .price-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-value {
+      font-size: 22px;
+      font-weight: 500;
+      margin: 16px 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .price-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Опыт / Образование */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      font-size: 14px;
+    }
+
+    .timeline-year {
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .timeline-content strong {
+      font-weight: 500;
+    }
+
+    .timeline-content p {
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Футер */
+    footer {
+      padding: 48px 0 64px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 48px 0;
+        gap: 32px;
+      }
+      .hero-img-wrap {
+        aspect-ratio: 1/1;
+      }
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      footer {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand">Светлана Соковикова</div>
+      <div class="status-badge">
+        <span class="status-dot"></span> Ведется запись на консультации
+      </div>
+    </header>
+
+    <!-- Главный экран -->
+    <main class="hero">
+      <div class="hero-text">
+        <h1>Психологическое консультирование и индивидуальный коучинг</h1>
+        <p>Помогаю преодолеть кризисы, выйти из состояния выгорания и выстроить понятную стратегию личного и профессионального развития.</p>
+        <div class="actions">
+          <!-- Сюда вставляется ссылка на Telegram мамы -->
+          <a href="https://t.me/твой_ник" target="_blank" class="btn">Написать в Telegram</a>
+          <a href="#formats" class="btn-secondary">Услуги и форматы ↓</a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <!-- Сюда подставишь реальное фото мамы -->
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Светлана Соковикова">
+      </div>
+    </main>
+
+    <!-- С какими запросами работает -->
+    <section>
+      <div class="section-title">С чем я помогаю</div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Кризисы и выгорание</h3>
+          <p>Работа с хронической усталостью, апатией, потерей мотивации и поиском внутренних опор.</p>
+        </div>
+        <div class="card">
+          <h3>Принятие решений</h3>
+          <p>Выход из ступора при смене карьеры, масштабировании дела или сложных жизненных выборах.</p>
+        </div>
+        <div class="card">
+          <h3>Отношения и границы</h3>
+          <p>Выстраивание здоровой коммуникации с партнерами, коллегами и близкими без чувства вины.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форматы работы -->
+    <section id="formats">
+      <div class="section-title">Форматы и стоимость</div>
+      <div class="grid-3">
+        
+        <div class="card price-card">
+          <div>
+            <h3>Ознакомительный созвон</h3>
+            <p>15-минутная встреча онлайн для знакомства, определения запроса и понимания формата работы.</p>
+            <div class="price-value">0 ₽</div>
+            <div class="price-desc">15 минут / Zoom</div>
+          </div>
+          <a href="https://t.me/твой_ник" target="_blank" class="btn" style="background:#EDEDEB; color:#191919; text-align:center;">Записаться</a>
+        </div>
+
+        <div class="card price-card">
+          <div>
+            <h3>Индивидуальная консультация</h3>
+            <p>Глубокий разбор конкретной ситуации, поиск причин затыка и формирование плана действий.</p>
+            <div class="price-value">3 500 ₽</div>
+            <div class="price-desc">60 минут / Онлайн или очно</div>
+          </div>
+          <a href="https://t.me/твой_ник" target="_blank" class="btn" style="text-align:center;">Выбрать сессию</a>
+        </div>
+
+        <div class="card price-card">
+          <div>
+            <h3>Сопровождение (4 сессии)</h3>
+            <p>Системная работа над долгосрочной целью с поддержкой между встречами в мессенджере.</p>
+            <div class="price-value">13 000 ₽</div>
+            <div class="price-desc">4 встречи по 60 мин + трекинг</div>
+          </div>
+          <a href="https://t.me/твой_ник" target="_blank" class="btn" style="text-align:center;">Обсудить пакет</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Образование и подход -->
+    <section>
+      <div class="section-title">Опыт и образование</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">Базовое образование</div>
+          <div class="timeline-content">
+            <strong>Удмуртский государственный университет</strong>
+            <p>Профильное высшее образование, психологический факультет.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Квалификация</div>
+          <div class="timeline-content">
+            <strong>Сертифицированный коучинг и тренинговая работа</strong>
+            <p>Инструменты когнитивно-поведенческого подхода и практической психологии.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Принцип работы</div>
+          <div class="timeline-content">
+            <strong>Конфиденциальность и бережность</strong>
+            <p>Безопасное пространство без критики, готовых рецептов и навязывания чужого опыта.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+      <div>© 2026 Светлана Соковикова</div>
+      <div>Ижевск / Онлайн по всему миру</div>
+    </footer>
+  </div>
+
+</body>
+</html>
