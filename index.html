@@ -1,384 +1,66 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Светлана Соковикова — Психолог и бизнес-тренер</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Главный сниппет выдачи Яндекса: содержит имя, город, сайт и ключевые профессии -->
+    <title>Светлана Соковикова — психолог, медиатор, бизнес-тренер в Ижевске | sokovikovasvetlana.ru</title>
+    
+    <meta name="yandex-verification" content="4a5f1cef1103bbc1" />
 
-  <style>
-    :root {
-      --bg: #FBFBFA;
-      --card-bg: #FFFFFF;
-      --text-main: #333333;
-      --text-muted: #666666;
-      --text-light: #9d9d9d;
-      --border: #E5E5E5;
-      --accent-teal: #66b9ac;
-      --accent-blue: #5199ff;
-      --max-width: 980px;
-    }
+    <!-- Точное описание с геопривязкой и ключевыми фразами -->
+    <meta name="description" content="Официальный сайт Светланы Соковиковой (sokovikovasvetlana.ru). Профессиональный психолог (КПТ), медиатор конфликтов и бизнес-тренер в Ижевске и онлайн. Опыт работы с корпоративными клиентами: Концерн «Калашников», ИРЗ, Корпорация развития Удмуртии.">
+    <meta name="author" content="Светлана Соковикова">
+    <meta name="robots" content="index, follow">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Светлана Соковикова — психолог, медиатор, бизнес-тренер | Ижевск">
+    <meta property="og:description" content="Индивидуальное психологическое консультирование, семейная и трудовая медиация, тренинги для бизнеса в Ижевске.">
+    <meta property="og:url" content="https://svetlanasokovikova.ru/">
+    <meta property="og:image" content="https://svetlanasokovikova.ru/hero.jpg">
 
-    html {
-      scroll-behavior: smooth;
+    <!-- Структурированные данные Schema.org (Яндекс считывает их напрямую для формирования карточки специалиста) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Светлана Соковикова",
+      "alternateName": [
+        "Соковикова Светлана",
+        "Svetlana Sokovikova",
+        "sokovikovasvetlana.ru",
+        "svetlanasokovikova.ru"
+      ],
+      "url": "https://svetlanasokovikova.ru/",
+      "image": "https://svetlanasokovikova.ru/hero.jpg",
+      "jobTitle": "Психолог, медиатор, бизнес-тренер",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ижевск",
+        "addressRegion": "Удмуртская Республика",
+        "addressCountry": "RU"
+      },
+      "alumniOf": "Удмуртский государственный университет",
+      "knowsAbout": [
+        "Когнитивно-поведенческая терапия",
+        "Медиация и урегулирование споров",
+        "Бизнес-тренинги",
+        "Конфликт-менеджмент",
+        "Корпоративное обучение"
+      ],
+      "sameAs": [
+        "https://vk.com/sokovikova_svetlana",
+        "https://t.me/SokovikovaSvetlana"
+      ]
     }
+    </script>
 
-    body {
-      background-color: var(--bg);
-      color: var(--text-main);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Навигация */
-    header {
-      padding: 24px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      background: rgba(251, 251, 250, 0.95);
-      backdrop-filter: blur(8px);
-      z-index: 100;
-    }
-
-    nav ul {
-      display: flex;
-      gap: 24px;
-      list-style: none;
-    }
-
-    nav a {
-      color: #575656;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      font-family: 'Noto Serif', serif;
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--accent-blue);
-    }
-
-    .social-links {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .social-links a svg {
-      width: 26px;
-      height: 26px;
-      fill: var(--accent-teal);
-      transition: transform 0.2s, opacity 0.2s;
-    }
-
-    .social-links a:hover svg {
-      transform: scale(1.1);
-      opacity: 0.85;
-    }
-
-    /* Главный экран */
-    .hero {
-      padding: 70px 0 60px;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 40px;
-      align-items: center;
-    }
-
-    .hero-uptitle {
-      font-size: 18px;
-      font-weight: 700;
-      color: #575656;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    .hero-title {
-      font-family: 'Noto Serif', serif;
-      font-size: clamp(34px, 4vw, 48px);
-      font-weight: 700;
-      line-height: 1.2;
-      color: #575656;
-      margin-bottom: 24px;
-    }
-
-    .btn-main {
-      display: inline-block;
-      padding: 14px 28px;
-      border: 2px solid #000000;
-      color: #000000;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 15px;
-      border-radius: 4px;
-      transition: all 0.2s;
-    }
-
-    .btn-main:hover {
-      background-color: #000000;
-      color: #ffffff;
-    }
-
-    .hero-img-wrap {
-      width: 100%;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-    }
-
-    .hero-img-wrap img {
-      width: 100%;
-      height: auto;
-      display: block;
-      object-fit: cover;
-    }
-
-    /* Секции */
-    section {
-      padding: 60px 0;
-    }
-
-    .section-title {
-      font-family: 'Noto Serif', serif;
-      font-size: 26px;
-      font-weight: 700;
-      text-align: center;
-      color: #575656;
-      margin-bottom: 36px;
-      text-decoration: underline;
-      text-underline-offset: 6px;
-    }
-
-    /* Обо мне и особенности */
-    .bg-beige {
-      background-color: #dad5cf;
-    }
-
-    .bg-light-beige {
-      background-color: #fcf8f2;
-    }
-
-    .bg-gray {
-      background-color: #ccc7c0;
-    }
-
-    .about-box {
-      max-width: 780px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 18px;
-      color: #575656;
-      line-height: 1.8;
-    }
-
-    .about-list {
-      max-width: 760px;
-      margin: 0 auto;
-      list-style: disc;
-      padding-left: 20px;
-      color: #636262;
-      font-size: 18px;
-      line-height: 1.8;
-    }
-
-    .about-list li {
-      margin-bottom: 12px;
-    }
-
-    /* Запросы */
-    .requests-list {
-      max-width: 740px;
-      margin: 0 auto;
-      font-size: 18px;
-      color: #444;
-      line-height: 2;
-    }
-
-    .requests-list div {
-      margin-bottom: 10px;
-    }
-
-    /* Аккордеон услуг */
-    .accordion-item {
-      max-width: 780px;
-      margin: 0 auto 16px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: #ffffff;
-      overflow: hidden;
-    }
-
-    .accordion-header {
-      width: 100%;
-      padding: 20px 24px;
-      text-align: left;
-      background: none;
-      border: none;
-      cursor: pointer;
-      font-size: 18px;
-      font-weight: 600;
-      color: #575656;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: inherit;
-    }
-
-    .accordion-header svg {
-      width: 20px;
-      height: 20px;
-      stroke: var(--accent-teal);
-      transition: transform 0.2s;
-    }
-
-    .accordion-item.active .accordion-header svg {
-      transform: rotate(45deg);
-    }
-
-    .accordion-body {
-      display: none;
-      padding: 0 24px 20px;
-      color: #666;
-      font-size: 15px;
-      line-height: 1.7;
-    }
-
-    .accordion-item.active .accordion-body {
-      display: block;
-    }
-
-    /* Цены */
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .pricing-item {
-      padding-bottom: 16px;
-      margin-bottom: 24px;
-      border-bottom: 2px solid var(--accent-blue);
-    }
-
-    .pricing-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 6px;
-    }
-
-    .pricing-title {
-      font-size: 17px;
-      font-weight: 600;
-      color: #575656;
-    }
-
-    .pricing-cost {
-      font-size: 18px;
-      font-weight: 700;
-      color: #575656;
-      white-space: nowrap;
-    }
-
-    .pricing-desc {
-      font-size: 13px;
-      color: var(--text-light);
-      margin-top: 8px;
-    }
-
-    /* Галерея */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 24px;
-    }
-
-    .gallery-item {
-      aspect-ratio: 4/3;
-      border-radius: 6px;
-      overflow: hidden;
-      background: #e8e8e8;
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s;
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.04);
-    }
-
-    /* Контакты */
-    .contact-box {
-      max-width: 500px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 18px;
-      color: #575656;
-    }
-
-    .contact-box a {
-      color: #575656;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .contact-box a:hover {
-      color: var(--accent-teal);
-    }
-
-    footer {
-      padding: 30px 0;
-      text-align: center;
-      font-size: 13px;
-      color: var(--text-light);
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 768px) {
-      .hero {
-        grid-template-columns: 1fr;
-        padding: 40px 0;
-      }
-      nav ul {
-        display: none; /* Упрощение для мобильных */
-      }
-      .pricing-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-    }
-  </style>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@300;400;500;600&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
